@@ -633,7 +633,7 @@ export const StoreProvider = ({ children }) => {
     setAuthNotice('');
     setIsAuthOpen(false);
     showToast('أهلاً بك كضيف! يمكنك إتمام طلبك مباشرة بدون حساب.');
-    if (pendingCheckoutAfterAuth || cart.length > 0) {
+    if (pendingCheckoutAfterAuth) {
       setPendingCheckoutAfterAuth(false);
       setIsCheckoutOpen(true);
     }
@@ -661,6 +661,7 @@ export const StoreProvider = ({ children }) => {
     setCustomer(null);
     setIsGuest(false);
     localStorage.removeItem('bnabd_customer');
+    localStorage.removeItem('bnabd_current_user');
     localStorage.removeItem('bnabd_guest_mode');
     setCart([]);
     showToast('تم تسجيل الخروج بنجاح');
