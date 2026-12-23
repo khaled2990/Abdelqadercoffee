@@ -3240,3 +3240,7 @@ input:focus, select:focus, textarea:focus {
     padding: 12px;
   }
 }
+
+/* Cart toast layout */
+.toast-container { left: 16px; right: 16px; transform: none; align-items: center; }
+.toast { max-width: 380px; border-radius: 16px; text-align: center; line-height: 1.6; }
