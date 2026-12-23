@@ -493,8 +493,7 @@ export const StoreProvider = ({ children }) => {
       ];
     });
 
-    showToast(`تمت إضافة "${product.name}" (تحميص ${roast} • ${grind}) إلى السلة`);
-    setIsCartOpen(true);
+    showToast(`✓ تمت إضافة "${product.name}" إلى السلة`);
     return true;
   };
 
