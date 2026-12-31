@@ -10,7 +10,6 @@ export default defineConfig(() => {
       VitePWA({
         registerType: 'autoUpdate',
         includeAssets: [
-          'icon.svg',
           'apple-touch-icon.png',
           'pwa-192x192.png',
           'pwa-512x512.png',
@@ -18,7 +17,7 @@ export default defineConfig(() => {
         ],
         manifest: {
           id: '/',
-          name: 'بن عبدالقادر - Coffee',
+          name: 'بن عبدالقادر',
           short_name: 'بن عبدالقادر',
           description: 'بن عبدالقادر ف الأصل حاضر - توليفات بن وسينجل أوريجين وإسبريسو ونكهات ومشروبات في سوهاج.',
           lang: 'ar',

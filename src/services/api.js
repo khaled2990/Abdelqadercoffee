@@ -120,7 +120,7 @@ export const toCategoryId = (title = '') =>
     .replace(/\s+/g, '-')
     .replace(/[^\u0621-\u064Aa-zA-Z0-9_-]/g, '');
 
-export const STORE_WHATSAPP_NUMBER = '201043494556';
+export const STORE_WHATSAPP_NUMBER = '201035803011';
 
 export const normalizeDigits = (value = '') =>
   String(value || '')

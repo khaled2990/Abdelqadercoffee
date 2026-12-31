@@ -262,7 +262,7 @@ export const InvoiceModal = ({ order, onClose, showToast, showSendToCustomer = t
             <div>
               <div className="invoice-brand-name">بن عبدالقادر - Coffee</div>
               <div className="invoice-brand-sub">سوهاج • ميدان الشهيد عبدالمنعم رياض وأول القيسارية</div>
-              <div className="invoice-brand-sub">هاتف / واتساب: 01043494556</div>
+              <div className="invoice-brand-sub">هاتف: 01043494556 • واتساب: 01035803011</div>
             </div>
           </div>
 
